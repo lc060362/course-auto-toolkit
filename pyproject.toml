@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unipus-old"
+version = "0.1.0"
+description = "U 校园旧版学习辅助 CLI 与工作台"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "playwright>=1.40"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["unipus_old*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

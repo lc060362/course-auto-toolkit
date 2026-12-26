@@ -1,0 +1,12 @@
+{
+  "username": "",
+  "password": "",
+  "base_url": "https://api.deepseek.com",
+  "api_key": "",
+  "model": "deepseek-chat",
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "timeout": 120,
+  "video_playback_rate": 2,
+  "ai_helper_path": ""
+}

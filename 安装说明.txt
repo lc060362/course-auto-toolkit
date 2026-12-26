@@ -1,0 +1,33 @@
+Course Auto Toolkit 安装说明
+============================
+
+旧版 U 校园工具与通用脚本
+------------------------
+1. 安装 Python 3.10 或更新版本，并解压整个项目目录。
+2. Windows 用户双击“安装.bat”，或按 README.md 创建虚拟环境并安装 requirements.txt。
+3. 需要 DeepSeek 作答时，复制 config.example.json 为 config.json 并只在本机填写配置。
+4. 双击 UnipusUnified.bat 打开旧版工作台。首次使用时手动登录，再扫描自己有权访问的课程目录。
+5. 作答默认先预览。只有确认答案后才使用提交操作。
+
+学习通脚本
+----------
+在浏览器安装 Tampermonkey 或 ScriptCat，再按 learningtong/README.md 导入脚本。
+脚本调整播放速度和任务点导航。自动视频弹题会选择第一个可见答案，可能不正确，不能保证成绩。
+
+U 校园 AI 版
+------------
+ucloud_ai/ 是保留上游许可证的源码副本，不包含二进制程序或本机配置。依赖与使用方式参阅 ucloud_ai/README.md 和上游文档。
+通用时长启动/监控示例在 ucloud_tools/。账号和密码通过环境变量提供，实例、班级与课程标识需要运行者自行填写。
+
+测试
+----
+安装开发依赖后运行：
+
+  python -m pip install -e ".[test]"
+  python -m pytest
+
+隐私与来源
+----------
+不要提交 config.json、state、.tmp、.venv、tools 下的可执行程序、账号、密码、cookies、API Key、日志、截图或个人课程信息。
+学习通上游脚本来源与 MIT License 见 learningtong/。
+U 校园 AI 版来源、AGPL-3.0 与本地改动说明见 ucloud_ai/。
